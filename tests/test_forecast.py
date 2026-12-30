@@ -1,6 +1,6 @@
 import unittest
 import numpy as np
-from forecast import forecast
+from extension.forecast import forecast
 
 
 class DelayTests(unittest.TestCase):
